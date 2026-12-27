@@ -23,7 +23,7 @@ npm run check
 
 ## Presentation gap
 
-Experiments use `{exercise}` directives and do not attach a hidden `{solution}` dropdown. Solution markup is deferred.
+Experiment 5 includes a worked prediction with a dropdown solution. Keep assessed lab answers in the instructor notes. Regenerate the comparison panels with `python3 scripts/slit-comparison.py`.
 
 ## Published site checks
 

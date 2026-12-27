@@ -55,6 +55,45 @@ I(\theta) = I_0\left[\frac{\sin\beta}{\beta}\right]^{2},
 \qquad \beta = \frac{\pi a \sin\theta}{\lambda} .
 $$ (eq-diff-single)
 
+```{card} Predict the width of the bright band
+:class: qp-prediction
+
+A 100 μm slit produces a central band 10 mm wide. You double the slit
+width while keeping the wavelength and screen distance fixed. Sketch the
+new band and mark its first two dark edges before comparing the curves.
+```
+
+`````{figure}
+:label: fig:exp05:slit-width
+
+````{grid} 1 1 2 2
+```{grid-item}
+![The 100 μm slit has first minima at −5 and +5 mm.](../images/slit-100.svg)
+```
+```{grid-item}
+![The 200 μm slit has first minima at −2.5 and +2.5 mm.](../images/slit-200.svg)
+```
+````
+
+Single-slit patterns for 500 nm light on a screen 1 m away in the
+small-angle approximation. Dashed lines mark the first minima. Each curve
+is divided by its own peak intensity, so the heights do not compare brightness.
+`````
+
+```{exercise}
+:label: ex:exp05:width
+
+Using {ref}`fig:exp05:slit-width`, predict the central width for a 250 μm slit.
+```
+
+```{solution} ex:exp05:width
+:label: sol:exp05:width
+:class: dropdown
+
+The first minima are at $x \approx \pm L\lambda/a$. The full width
+therefore scales as $1/a$, giving $10\,\mathrm{mm} \times 100/250 = 4\,\mathrm{mm}$.
+```
+
 The central maximum is twice as wide as the others and contains about 90% of
 the transmitted power. Narrowing the slit *widens* the pattern — the inverse
 relationship between aperture and angular spread that, translated into

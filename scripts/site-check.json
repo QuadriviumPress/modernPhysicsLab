@@ -1,5 +1,7 @@
 {
   "search": {
     "exp-01-michelson-interferometer": true
-  }
+  },
+  "maxWebBytes": 3000000,
+  "maxExportBytes": 1000000
 }

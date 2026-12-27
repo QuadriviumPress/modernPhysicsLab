@@ -85,6 +85,8 @@ site:
   template: book-theme
   title: Modern Physics Laboratory
   nav:
+    - title: Book catalogue
+      url: https://quadriviumpress.github.io/
     - title: Sources & Attribution
       url: https://github.com/QuadriviumPress/modernPhysicsLab/blob/main/SOURCES.md
   actions:

@@ -11,7 +11,20 @@ const experimentFiles = fs.readdirSync(experimentDir)
 for (const file of experimentFiles) {
   const sourcePath = path.join(experimentDir, file);
   const source = fs.readFileSync(sourcePath, 'utf8');
-  const figures = [...source.matchAll(/```\{figure\}\s+([^\n]+)\n([\s\S]*?)\n```/g)];
+  const figures = [...source.matchAll(/```\{figure\}[ \t]+([^\n]+)\n([\s\S]*?)\n```/g)];
+
+  // The pair of experimental diagrams remains mandatory alongside comparison grids.
+  if (file.startsWith('exp-05-')) {
+    const grid = source.match(/^`````\{figure\}\n:label: fig:exp05:slit-width\n([\s\S]*?)\n`````$/m)?.[1] ?? '';
+    const panels = [...grid.matchAll(/!\[([^\]]+)\]\(([^)]+)\)/g)];
+    if (panels.length !== 2) errors.push('Expected two labeled slit profiles');
+    for (const [index, [, alt, image]] of panels.entries()) {
+      const expected = `../images/slit-${(index + 1) * 100}.svg`;
+      if (image !== expected || !alt.trim() || !fs.existsSync(path.resolve(experimentDir, image))) {
+        errors.push(`Check profile ${expected} and its description`);
+      }
+    }
+  }
 
   if (figures.length !== 2) {
     errors.push(`${file} must contain exactly two figures (theory and apparatus); found ${figures.length}`);
@@ -45,4 +58,4 @@ for (const file of experimentFiles) {
 
 if (errors.length) throw new Error(errors.join('\n'));
 
-console.log(`Book structure, MyST metadata, and ${experimentFiles.length * 2} experiment figures are valid.`);
+console.log(`Book structure, MyST metadata, and ${experimentFiles.length * 2} apparatus and theory figures plus the slit comparison are valid.`);
