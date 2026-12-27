@@ -220,6 +220,16 @@ The transmission-diffraction bench for the slit, aperture, and grating. Measure 
 
 ### Part A — Single slit
 
+```{card} Predict the change in fringe spacing
+:class: qp-prediction
+
+Choose two known slits. With the wavelength and screen distance fixed,
+predict the ratio of the central maximum widths for the narrower and wider
+slits. Record which width you put in the numerator. After step 4, compare
+your prediction with the ratio of the measured distances between the first
+dark fringes on either side of the center.
+```
+
 1. Set $L \approx 2\ \text{m}$ and illuminate a slit of known width.
 2. Record the positions of visible minima on both sides of the center, through
    $m=\pm4$ if the field and dynamic range permit. The separation of the
