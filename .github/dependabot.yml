@@ -1,3 +1,4 @@
+# Canonical Dependabot config for a Node-based QuadriviumPress book repo
 version: 2
 updates:
   - package-ecosystem: npm
@@ -17,3 +18,8 @@ updates:
       minor-and-patch:
         patterns: ["*"]
         update-types: ["minor", "patch"]
+  - package-ecosystem: pip
+    directory: "/"
+    schedule:
+      interval: weekly
+    open-pull-requests-limit: 10
