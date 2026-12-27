@@ -8,6 +8,8 @@ numbering:
 
 # Experiment 10 — The Balmer Series and the Rydberg Constant
 
+[Pre-lab](#review-10-pre-lab) · [Procedure](#review-10-procedure) · [Analysis](#review-10-analysis) · [Post-lab questions](#review-10-post-lab)
+
 :::{admonition} At a glance
 :class: seealso
 
@@ -128,6 +130,7 @@ you are trying to see. The refractive index varies with wavelength and ambient
 conditions. Use a wavelength-dependent standard-air conversion for a precise
 comparison, or include the approximation in your uncertainty budget.
 
+(review-10-pre-lab)=
 ## Pre-lab
 
 :::{exercise}
@@ -197,6 +200,7 @@ angle on the incident side. Use the actual instrument geometry and its angle
 zero for conversion to wavelength.
 ```
 
+(review-10-procedure)=
 ## Procedure
 
 ### Before you calibrate
@@ -266,6 +270,7 @@ drift before measuring hydrogen; document the achieved calibration accuracy.
     line, preferably bracketing the measured span. Treat a shift as evidence
     of drift and include its effect in the uncertainty budget.
 
+(review-10-analysis)=
 ## Analysis
 
 ### Wavelengths
@@ -324,6 +329,7 @@ $R_{\text{H}}$ and state the assumptions behind this leading-order relation.
 Otherwise report the bound your data place on the difference and explain why
 they do not determine the mass ratio.
 
+(review-10-post-lab)=
 ## Post-lab questions
 
 :::{exercise}

@@ -8,6 +8,8 @@ numbering:
 
 # Experiment 13 — Counting Statistics, Half-Life, and Gamma Attenuation
 
+[Pre-lab](#review-13-pre-lab) · [Procedure](#review-13-procedure) · [Analysis](#review-13-analysis) · [Post-lab questions](#review-13-post-lab)
+
 :::{admonition} At a glance
 :class: seealso
 
@@ -125,6 +127,7 @@ apparent half-value layer is larger. Collimating the beam reduces this
 questions below.
 :::
 
+(review-13-pre-lab)=
 ## Pre-lab
 
 :::{exercise}
@@ -187,6 +190,7 @@ holder or tools and return them to designated storage. See [](#lab-safety).
 Two fixed geometries. (a) The short-lived $^{137m}$Ba planchet counted at close, unchanging range for the half-life run. (b) A long-lived check source counted through increasing lead thickness for the attenuation run.
 ```
 
+(review-13-procedure)=
 ## Procedure
 
 ### Before you start the timed runs
@@ -262,6 +266,7 @@ counts and confirm they are near 3 and 30 before committing to the full runs.
 13. Measure background with the source removed in the same detector and
     absorber geometry, including a check near each end of the series.
 
+(review-13-analysis)=
 ## Analysis
 
 ### Testing the Poisson hypothesis
@@ -368,6 +373,7 @@ NIST XCOM at the same energy. If the detector accepts scattered photons,
 label the fitted value an **effective** attenuation coefficient; agreement
 or disagreement alone cannot establish an interaction mechanism.
 
+(review-13-post-lab)=
 ## Post-lab questions
 
 :::{exercise}

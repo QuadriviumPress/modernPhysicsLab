@@ -8,6 +8,8 @@ numbering:
 
 # Experiment 11 — Alkali Spectra, Screening, and the Quantum Defect
 
+[Pre-lab](#review-11-pre-lab) · [Procedure](#review-11-procedure) · [Analysis](#review-11-analysis) · [Post-lab questions](#review-11-post-lab)
+
 :::{admonition} At a glance
 :class: seealso
 
@@ -140,6 +142,7 @@ Measuring this splitting tests the relativistic spin–orbit interaction in an
 atomic spectrum. The simple magnetic-field picture is only an approximation
 for an alkali electron moving through a screened core potential.
 
+(review-11-pre-lab)=
 ## Pre-lab
 
 :::{exercise}
@@ -213,6 +216,7 @@ separation is exaggerated; resolve the pair experimentally before reporting
 two centers.
 ```
 
+(review-11-procedure)=
 ## Procedure
 
 ### Before you search for weak lines
@@ -286,6 +290,7 @@ splitting or resolution limit, and the settings used.
     check whether the instrument can actually resolve its much closer pair
     before reporting a splitting.
 
+(review-11-analysis)=
 ## Analysis
 
 ### The splitting
@@ -389,6 +394,7 @@ single number summarizes binding energy; the physical screening varies
 with radius and is not a measured constant charge. Compare the values
 with the long-range ionic-core charge $+1$ and bare nuclear charge $+11$.
 
+(review-11-post-lab)=
 ## Post-lab questions
 
 :::{exercise}

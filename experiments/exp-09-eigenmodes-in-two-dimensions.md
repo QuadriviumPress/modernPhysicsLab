@@ -8,6 +8,8 @@ numbering:
 
 # Experiment 9 — Eigenmodes, Degeneracy, and Nodal Patterns
 
+[Pre-lab](#review-09-pre-lab) · [Procedure](#review-09-procedure) · [Analysis](#review-09-analysis) · [Post-lab questions](#review-09-post-lab)
+
 :::{admonition} At a glance
 :class: seealso
 
@@ -149,6 +151,7 @@ obeys a fourth-order bending equation, unlike the second-order acoustic and
 Schrödinger equations. Hydrogenic angular nodes are surfaces in three
 dimensions, so their counts are not interchangeable with plate lines.
 
+(review-09-pre-lab)=
 ## Pre-lab
 
 :::{exercise}
@@ -222,6 +225,7 @@ a Chladni plate collects near bending-mode nodal lines; the pattern is
 illustrative, not a calculated plate eigenfunction.
 ```
 
+(review-09-procedure)=
 ## Procedure
 
 ### Before you sweep
@@ -297,6 +301,7 @@ microphone, or room response; test the competing explanations.
     $2p$, $3d$, and $3s$ states. Sketch or plot one orbital density and
     explain which nodal feature has no direct plate counterpart.
 
+(review-09-analysis)=
 ## Analysis
 
 ### Assigning modes and fitting
@@ -369,6 +374,7 @@ model $N=Af^3+Bf^2$ with positive $A,B$, its local log-slope lies
 **between 2 and 3**, not above 3. A power-law fit to a short discrete
 spectrum need not recover that smooth slope.
 
+(review-09-post-lab)=
 ## Post-lab questions
 
 :::{exercise}

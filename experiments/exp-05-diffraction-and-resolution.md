@@ -8,6 +8,8 @@ numbering:
 
 # Experiment 5 — Diffraction and the Resolution Limit
 
+[Pre-lab](#review-05-pre-lab) · [Procedure](#review-05-procedure) · [Analysis](#review-05-analysis) · [Post-lab questions](#review-05-post-lab)
+
 :::{admonition} At a glance
 :class: seealso
 
@@ -173,6 +175,7 @@ proof of this inequality: weak efficiency, disc cover layers, alignment, and
 limited angular coverage can also hide one. The nominal pitches are tabulated
 in this [Stony Brook optical-disc teaching project](https://www.stonybrook.edu/laser/_carolina/project/).
 
+(review-05-pre-lab)=
 ## Pre-lab
 
 :::{exercise}
@@ -237,6 +240,7 @@ an eye in the beam plane. Do not cut or peel discs. See [](#lab-safety).
 The transmission-diffraction bench for the slit, aperture, and grating. Measure large angles with a rotating detector or protractor. Optical discs require a separate reflection layout, with the diffracted orders detected on the **incident** side.
 ```
 
+(review-05-procedure)=
 ## Procedure
 
 ### Before you take diffraction data
@@ -335,6 +339,7 @@ your widest and narrowest slits give patterns of the expected *relative*
     plus iris calibration and geometry uncertainty; a visual threshold is not
     a direct measurement of the ideal Rayleigh boundary.
 
+(review-05-analysis)=
 ## Analysis
 
 ### Slit width from minima
@@ -397,6 +402,7 @@ Report the ratio measured/predicted with the uncertainties you can support.
 Discuss pinhole size, eye optics, pupil diameter, brightness, and observer
 judgment before interpreting disagreement with the ideal criterion.
 
+(review-05-post-lab)=
 ## Post-lab questions
 
 :::{exercise}

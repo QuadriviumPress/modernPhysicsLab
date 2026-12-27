@@ -8,6 +8,8 @@ numbering:
 
 # Experiment 1 — The Michelson Interferometer and the Ether Null Result
 
+[Pre-lab](#review-01-pre-lab) · [Procedure](#review-01-procedure) · [Analysis](#review-01-analysis) · [Post-lab questions](#review-01-post-lab)
+
 :::{admonition} At a glance
 :class: seealso
 
@@ -112,6 +114,7 @@ You will not repeat their sensitivity. You will
 *quantify* how far short of it you fall, which is the honest version of the
 experiment and teaches more than a rigged one would.
 
+(review-01-pre-lab)=
 ## Pre-lab
 
 Answer in your notebook before you arrive.
@@ -181,6 +184,7 @@ moving an optic. See [](#lab-safety).
 The Michelson interferometer. The beamsplitter sends light down two perpendicular arms; translating the movable mirror by $d$ sweeps $N = 2d/\lambda$ fringes past a point on the screen.
 ```
 
+(review-01-procedure)=
 ## Procedure
 
 ### Before you align
@@ -260,6 +264,7 @@ problem, and it is much cheaper to find it now.
     uncertainty. Check for mechanical flexure with repeated rotations. A
     shift that follows a loose optic is not evidence for the modeled drift.
 
+(review-01-analysis)=
 ## Analysis
 
 ### Wavelength
@@ -326,6 +331,7 @@ $29.8\ \text{km/s}$ and the historical experiment's sensitivity. Only a
 controlled rotation with a null result could support an experimental upper
 bound under the model, and mechanical shifts must be excluded first.
 
+(review-01-post-lab)=
 ## Post-lab questions
 
 :::{exercise}
