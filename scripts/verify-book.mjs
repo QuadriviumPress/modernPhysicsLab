@@ -1,6 +1,6 @@
 import fs from 'node:fs';
 import path from 'node:path';
-import { root } from './verify-myst.mjs';
+import { root } from '@quadriviumpress/myst-tools/verify';
 
 const errors = [];
 const experimentDir = path.join(root, 'experiments');
