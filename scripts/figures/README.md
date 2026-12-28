@@ -69,3 +69,13 @@ with any change to the scripts, so the site and the source stay in step.
   the viewer's fonts.
 - These are schematic, not to-scale ray diagrams: angles and proportions are
   chosen for legibility, not for optical accuracy.
+
+## Reproducibility
+
+After `npm ci` and installing the figure requirements, run
+`scripts/check-figures.sh`. The checker regenerates the diagrams in a temporary
+directory. The published artwork reviewed in commit `f951f41` includes edits
+that some generators do not reproduce. Each entry in `reviewed.json` records
+the exact published and generated SHA-256 values. A change to either fails
+the check. Reconcile each pair visually and remove its entry when the script
+reproduces the approved artwork. Avoid batch replacement of reviewed diagrams.

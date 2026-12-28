@@ -1,0 +1,94 @@
+{
+  "exp02-time-of-flight-schematic.svg": {
+    "published": "c9a9c412e008777fe048174bf10c1565fbd4b1634fc8df45c2c7eedf79d01712",
+    "generated": "ed5ff53a9e4d3fdfd6de726bf741ad9929b80bde71a90058628f86a0a872c7bc"
+  },
+  "exp03-absorption-curve-concept.svg": {
+    "published": "a65c55da2670e70546b50efae6b4eb68d8d99118600fd30a76e6ea4c8a43cb30",
+    "generated": "1a5f4a3e1ec20f0c6e0e4d061ce4cad1c8503c8901f7e7892c6177041c5048aa"
+  },
+  "exp04-interference-bench-schematic.svg": {
+    "published": "1913f7eb3939e5335b96736b6324b09a15dc0dcb1423fe5dbb6012a2522d5115",
+    "generated": "98b70da0337c1ac87db1441a483dead103db43a92dbe5b1a7cdf8ae06eda69e5"
+  },
+  "exp05-diffraction-bench-schematic.svg": {
+    "published": "837dcc11ee0f9df8329e488cdd3fc53fa7ec483973580682ba1669e6ec021dc5",
+    "generated": "ab816754e1486cab003dceaf26a217b0d818551f73123ef8c404db52ceaf0893"
+  },
+  "exp05-rayleigh-criterion-concept.svg": {
+    "published": "6b052cc06ae76eca38fdc6aec28bd820c6ef7c42782b1706dc2e9795ed75141a",
+    "generated": "798e5ad19267935f6c0a359e22fbfa628f3f59fabe61f82bc46302ccd71f0c68"
+  },
+  "exp06-led-fit-concept.svg": {
+    "published": "d34995c196526e033e84772654fbbbb7ec32e510ccd43204f00d4efd92eaded5",
+    "generated": "2275ff95def1f9f38e37dc9ba7e49ee8a0ee7f1109e590e3b3befa12b5855b1a"
+  },
+  "exp06-led-planck-schematic.svg": {
+    "published": "be86c967e2ceaa11ffe3b5a94c3d5499ba295726222af05f4202df2fbe3c6242",
+    "generated": "a1d63d77ec19347b52f941748031ca8e22c6dc4cac8017a201917ec23df94bc3"
+  },
+  "exp07-complementarity-concept.svg": {
+    "published": "fe9a552ccdd91c8a25022a525576614ac6c69add2ba87465d2a9c8ce94a77df9",
+    "generated": "a6c99513b67ba168c552661d8ff9c17311d656bbb720ed2ae5a6a47bf5c17ba2"
+  },
+  "exp07-quantum-eraser-schematic.svg": {
+    "published": "533e329a096d834a1caf6859c881e9a5133e4c05e3723c245568aa502dcd4b18",
+    "generated": "41c46a208c9bfe8cdbf89198e18f64135f28fd4da45388f748b580a962661e36"
+  },
+  "exp08-ftir-schematic.svg": {
+    "published": "7e5f19f69dd340aa986af797ca9b2794af03096dbcb1949e0c3e47f452a21cd8",
+    "generated": "beadae27b7d3957ee184403a1b8ae7c127967802c8898f4260923257eea24078"
+  },
+  "exp08-quantum-barrier-concept.svg": {
+    "published": "b3583e42d51c22c88d6a33cfe083b5722ba0dad857bc67cd4d004c52e3dc100a",
+    "generated": "0a5988a5afd90a3217c28668e7fdb064737be56c8e5c32bc72b793fadc542789"
+  },
+  "exp09-eigenmodes-schematic.svg": {
+    "published": "a439b99dcc5a3538abb69df5e72a2e4539328916763191cf1899f83df014a1db",
+    "generated": "55972b6d9cfd0267e52bbbfc3d36ef2d2357a915189d9ce36fc02c592f2a5182"
+  },
+  "exp09-mode-counting-concept.svg": {
+    "published": "c0bf9f27c9cab6b69de962b9d04a37820377bf9041aef3259868f7da31c4bf95",
+    "generated": "516a9764c4fc8059a88a0187726c966172cc3c0ebcc5252c6002d9374b5f378f"
+  },
+  "exp10-balmer-spectrometer-schematic.svg": {
+    "published": "d86c91c94472158dd5ca08bd8e70eb44330750b0833d8f76ae21dee6fa46e160",
+    "generated": "4b68a633580fef18a4358691f6710db1456deebeb9259b3e4231be0709239ce4"
+  },
+  "exp10-energy-levels-concept.svg": {
+    "published": "5c2bc709b2a1597c669665379c30faad64a68e6344fad75594268995236b40fc",
+    "generated": "6db64fa76dd30dd8b6c3c5b522263da1e6b0b2eb0fbcb1e1792d358391d5670a"
+  },
+  "exp11-quantum-defect-concept.svg": {
+    "published": "d6152c4fc97fb9714df2e439b2b0e4db7b110ef349a52cb2af50cbb527732716",
+    "generated": "7f8c67589c0c9079d3c8eec96af1566939103b80d1f90d590e84afa9c591aa84"
+  },
+  "exp11-sodium-spectrometer-schematic.svg": {
+    "published": "63d65f175bca59236624d06431d1a6de82273642a87510bfb75c124819f70fe2",
+    "generated": "13ef6b8d7b909b85ae380b8fb03e27e59beef9996bb55b6ffd886167bbc545ae"
+  },
+  "exp12-fluorescence-schematic.svg": {
+    "published": "c602def86702f5b9e6214891e8d737987c25e879c68a0a2128571a8a922fd079",
+    "generated": "8859af7c43c4f87b0f66dc79a49bee5c99ce3657deb3ba792f8dc5dd670c40ae"
+  },
+  "exp12-franck-condon-concept.svg": {
+    "published": "8696676fc2cfc4b0739480dd915828cc566dee94fed1f00da31b3385e4f77f2f",
+    "generated": "05ab7524204b7ee98b31169f5a1894906f5b4afb63d09e2d0cafe07aa5a31abe"
+  },
+  "exp13-counting-schematic.svg": {
+    "published": "7355f5c3a5f08d08cd4db767ad9ba99b620298ca7ff8713d3f171925c83adafd",
+    "generated": "f0aa106a922d81a4b489e133b88187916e9c5bed7a5dfdb83a2651485f494b98"
+  },
+  "exp13-poisson-gaussian-concept.svg": {
+    "published": "95b1e113aa3b8756a95cbed3b4356da7b714b9f25c5ea675817234dc411374ca",
+    "generated": "a2f5de205be7419e0b01b47e99067ce6dbcf6266ebefb2a6968960f8cd51f89d"
+  },
+  "exp14-muon-telescope-schematic.svg": {
+    "published": "1e84dd5d50797f58a120ae009dc5d6da9ce7ff377b8bc1bf37c54860e5cd8a2f",
+    "generated": "9d2bc7796352ca029babf2b7b3cb0f6bdb9997a314fbb4a9b2310e17495c76f4"
+  },
+  "exp14-time-dilation-concept.svg": {
+    "published": "adb82c0302e8e694cdbd51d2a94cb9a1912aed3b49e96a87b2c988ea695f7d6f",
+    "generated": "c969596222e50138f6769326110c316d56fcfe83acddfb714b3a7e57624bbfd8"
+  }
+}
