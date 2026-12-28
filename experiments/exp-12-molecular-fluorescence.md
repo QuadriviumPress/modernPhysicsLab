@@ -8,6 +8,8 @@ numbering:
 
 # Experiment 12 — Molecular Fluorescence, the Stokes Shift, and Franck–Condon
 
+[Pre-lab](#review-12-pre-lab) · [Procedure](#review-12-procedure) · [Analysis](#review-12-analysis) · [Post-lab questions](#review-12-post-lab)
+
 :::{admonition} At a glance
 :class: seealso
 
@@ -103,6 +105,7 @@ dark and stray-light floor. Chemical changes, aggregation, scattering,
 and instrumental stray light can produce different deviations; the
 concentration series tests the range over which the relation holds.
 
+(review-12-pre-lab)=
 ## Pre-lab
 
 :::{exercise}
@@ -177,6 +180,7 @@ Keep ethanol and acetone away from heat and ignition sources.
 Two geometries, one cuvette. (a) Excitation at 90 degrees to detection, with a long-pass filter, keeps the weak fluorescence from being swamped by scattered excitation light. (b) In-line transmission gives the absorption spectrum.
 ```
 
+(review-12-procedure)=
 ## Procedure
 
 ### Before you prepare the dilution series
@@ -268,6 +272,7 @@ feature later.
     absorption/emission pair, accounting for overlapping pigments,
     reabsorption, and solvent effects before interpreting the shift.
 
+(review-12-analysis)=
 ## Analysis
 
 ### Beer–Lambert
@@ -344,6 +349,7 @@ If no structure is resolved, state the instrument resolution and observed
 band width. Overlapping modes and broadening can hide even widely separated
 quanta, so an unresolved band alone gives no bound on their spacing.
 
+(review-12-post-lab)=
 ## Post-lab questions
 
 :::{exercise}

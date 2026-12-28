@@ -8,6 +8,8 @@ numbering:
 
 # Experiment 6 — Planck's Constant from Light-Emitting Diodes
 
+[Pre-lab](#review-06-pre-lab) · [Procedure](#review-06-procedure) · [Analysis](#review-06-analysis) · [Post-lab questions](#review-06-post-lab)
+
 :::{admonition} At a glance
 :class: seealso
 
@@ -143,6 +145,7 @@ $$ (eq-sb-fit)
 and a straight-line fit gives an effective $n$. Compare it with 4 without
 assuming it must equal 4.
 
+(review-06-pre-lab)=
 ## Pre-lab
 
 :::{exercise}
@@ -225,6 +228,7 @@ current–voltage data and paired with a **separate LED emission spectrum**.
 they do not directly measure emitted radiative power.
 ```
 
+(review-06-procedure)=
 ## Procedure
 
 ### Before you power a device
@@ -299,6 +303,7 @@ unchanged curve do not quantify device-to-device or model uncertainty.
 10. Take at least fifteen points, and take them over as wide a range as the
     lamp tolerates, since you are fitting an exponent.
 
+(review-06-analysis)=
 ## Analysis
 
 ### A voltage proxy by extrapolation
@@ -382,6 +387,7 @@ important; changing tungsten emissivity affects even hot points. The
 direction of a slope change is not guaranteed. Report the measured trend
 and which effects these data can actually distinguish.
 
+(review-06-post-lab)=
 ## Post-lab questions
 
 :::{exercise}

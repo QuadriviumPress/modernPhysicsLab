@@ -17,4 +17,4 @@ jobs:
     with:
       build-command: npm run check
       output-dir: _build/html
-      post-build-command: node scripts/setup-pwa.mjs
+      post-build-command: myst-tools pwa

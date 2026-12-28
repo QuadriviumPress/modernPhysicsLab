@@ -8,6 +8,8 @@ numbering:
 
 # Experiment 8 — Tunneling by Frustrated Total Internal Reflection
 
+[Pre-lab](#review-08-pre-lab) · [Procedure](#review-08-procedure) · [Analysis](#review-08-analysis) · [Post-lab questions](#review-08-post-lab)
+
 :::{admonition} At a glance
 :class: seealso
 
@@ -145,6 +147,7 @@ rings can calibrate $R$; the ring relation assumes an approximately spherical
 surface, an air film, and one reflection phase reversal. Do not use the
 oblique total-internal-reflection image as a Newton's-rings calibration.
 
+(review-08-pre-lab)=
 ## Pre-lab
 
 :::{exercise}
@@ -223,6 +226,7 @@ contact and reduces the reflected intensity there. The drawing shows the
 ports, not the camera's imaging optics or a scale drawing of the gap.
 ```
 
+(review-08-procedure)=
 ## Procedure
 
 ### Setup and controls
@@ -295,6 +299,7 @@ available decay range before proceeding.
    Compare its thick-barrier slope with [](#eq-ftir-T) and the optical
    **tail** slope after scaling each width by its own decay constant.
 
+(review-08-analysis)=
 ## Analysis
 
 ### From image to transmission curve
@@ -368,6 +373,7 @@ $\kappa d$ and $\kappa_q L$ on the horizontal axis. Compare their **slopes**
 after allowing separate vertical offsets. Do not expect the complete curves
 to coincide: boundary matching, polarization, and contact geometry differ.
 
+(review-08-post-lab)=
 ## Post-lab questions
 
 :::{exercise}
