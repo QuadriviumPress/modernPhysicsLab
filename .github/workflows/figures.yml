@@ -1,0 +1,27 @@
+name: Generated figures
+
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - 'scripts/figures/**'
+      - 'requirements-figures.txt'
+      - 'images/**'
+      - 'scripts/check-figures.sh'
+      - '.github/workflows/figures.yml'
+      - 'package-lock.json'
+      - '.nvmrc'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: figures-${{ github.event.pull_request.number || github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  check:
+    uses: QuadriviumPress/bindery/.github/workflows/figures.yml@main
+    with:
+      python-version: "3.14"
