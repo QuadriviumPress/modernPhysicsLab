@@ -13,6 +13,14 @@ especially the Week 14 muon telescope, need runs outside that period; arrange
 these with the instructor. The experiments use apparatus that a small
 department can maintain and are analyzed in Python.
 
+## Start reading
+
+Read [How to Use This Manual](front-matter/01-how-to-use-this-manual.md)
+and [Laboratory Safety](front-matter/02-laboratory-safety.md) before the
+[Michelson interferometer experiment](#exp-michelson). Complete the pre-lab
+before coming to the bench. Use your measurements for the analysis and
+post-lab questions.
+
 ## The schedule
 
 ```{list-table} Weekly experiments and the chapter each accompanies

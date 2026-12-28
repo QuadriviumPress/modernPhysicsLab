@@ -8,6 +8,8 @@ numbering:
 
 # Experiment 3 — Relativistic Electrons from Beta Decay
 
+[Pre-lab](#review-03-pre-lab) · [Procedure](#review-03-procedure) · [Analysis](#review-03-analysis) · [Post-lab questions](#review-03-post-lab)
+
 :::{admonition} At a glance
 :class: seealso
 
@@ -142,6 +144,7 @@ $$
 \left(\frac{v}{c}\right)_{\text{classical}} = \sqrt{\frac{2T_{\max}}{m_ec^2}} .
 $$ (eq-beta-classical)
 
+(review-03-pre-lab)=
 ## Pre-lab
 
 :::{exercise}
@@ -207,6 +210,7 @@ power down before changing detector connections. Read [](#lab-safety).
 The fixed source-absorber-tube geometry. Swapping absorber thicknesses and reading the transmitted count rate through each maps the range of the beta electrons in aluminum.
 ```
 
+(review-03-procedure)=
 ## Procedure
 
 ### Before you count
@@ -280,6 +284,7 @@ unverified voltage.
 10. Verify two or three of the absorbers' labeled mass thicknesses by
     weighing them and measuring their area. Foil labels are sometimes optimistic.
 
+(review-03-analysis)=
 ## Analysis
 
 ### Rates and their uncertainties
@@ -405,6 +410,7 @@ energy range, do not extrapolate this calibration without justification. If
 the range was only bounded, invert that bound and report the energy as a
 bound too.
 
+(review-03-post-lab)=
 ## Post-lab questions
 
 :::{exercise}

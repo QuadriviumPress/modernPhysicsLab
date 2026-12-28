@@ -8,6 +8,8 @@ numbering:
 
 # Experiment 2 — The Speed of Light
 
+[Pre-lab](#review-02-pre-lab) · [Procedure](#review-02-procedure) · [Analysis](#review-02-analysis) · [Post-lab questions](#review-02-post-lab)
+
 :::{admonition} At a glance
 :class: seealso
 
@@ -119,6 +121,7 @@ the fitted speed. Measure the cables and swap them once as a control; a
 path-dependent change in electronics or detector response would affect the
 slope.
 
+(review-02-pre-lab)=
 ## Pre-lab
 
 :::{exercise}
@@ -187,6 +190,7 @@ mark the path, keep the room clear, and terminate it on a beam stop. See
 The time-of-flight bench. A fast pulse is split into a fixed reference path and a folded path of measured length $L$; the inverse slope of delay versus $L$ estimates the propagation speed while fixed channel delays enter the intercept.
 ```
 
+(review-02-procedure)=
 ## Procedure
 
 ### Before you route the beam
@@ -264,6 +268,7 @@ amplitude after every move.
 11. If time allows, repeat one path length with the averaging turned off, to
     see what averaging bought you.
 
+(review-02-analysis)=
 ## Analysis
 
 Fit $\Delta t = L/c + \tau$ with both parameters free.
@@ -306,6 +311,7 @@ Plot the residuals. A curved pattern suggests an effect that changes with path
 length, such as detector illumination, pulse shape, or a changing electronic
 delay. Investigate before interpreting the fitted speed.
 
+(review-02-post-lab)=
 ## Post-lab questions
 
 :::{exercise}

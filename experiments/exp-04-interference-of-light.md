@@ -8,6 +8,8 @@ numbering:
 
 # Experiment 4 — Interference of Light
 
+[Pre-lab](#review-04-pre-lab) · [Procedure](#review-04-procedure) · [Analysis](#review-04-analysis) · [Post-lab questions](#review-04-post-lab)
+
 :::{admonition} At a glance
 :class: seealso
 
@@ -125,6 +127,7 @@ ratio of lengths; count intervals rather than dark lines. This assumes the
 slides meet at a stable contact line and the hair alone sets the gap at its
 end. See this [air-wedge derivation](https://web.njit.edu/~tyson/MTSE451_LECT2_Pt1_CH35_YF_v2.pdf).
 
+(review-04-pre-lab)=
 ## Pre-lab
 
 :::{exercise}
@@ -192,6 +195,7 @@ powering up. Handle cracked slides as sharps. See [](#lab-safety).
 The interference bench. Laser, slit plate, and screen or detector share a common rail so the slit-to-observation-plane distance $L$ is known. A camera may photograph the screen from outside the beam path.
 ```
 
+(review-04-procedure)=
 ## Procedure
 
 ### Before you record a pattern
@@ -281,6 +285,7 @@ If it does not, the usual causes are a mis-measured $L$ (measure from the
     resolved even at the narrowest setting, document the illumination and
     sensitivity limit instead of claiming a coherence threshold.
 
+(review-04-analysis)=
 ## Analysis
 
 ### Fringe spacing
@@ -349,6 +354,7 @@ Include uncertainty from the contact line and hair position. Compare with
 the micrometer reading using a standardized discrepancy only when both
 uncertainties are defensible.
 
+(review-04-post-lab)=
 ## Post-lab questions
 
 :::{exercise}

@@ -1,4 +1,6 @@
 version: 1
+# Shared navigation, theme and link rules. Run npm ci first.
+extends: node_modules/@quadriviumpress/myst-tools/myst.base.yml
 project:
   id: modern-physics-lab-manual
   title: Modern Physics Laboratory
@@ -23,15 +25,6 @@ project:
   license: CC-BY-NC-SA-4.0
   open_access: true
   github: QuadriviumPress/modernPhysicsLab
-  # Remote hosts often answer 403, 404, or 5xx to the CI checker even when the
-  # page is fine in a browser. Internal links and missing files still fail.
-  error_rules:
-    - rule: link-resolves
-      severity: ignore
-      keys:
-        - "{http,https}://**"
-    - rule: doi-link-valid
-      severity: ignore
 
   # Expanded on first use; render as hover tooltips on the website.
   abbreviations:
@@ -78,15 +71,13 @@ project:
   # Instructor material is deliberately outside the `toc` so that a student
   # build never renders it. Build it separately with:
   #   myst build instructor/*.md
+    - file: SOURCES.md
+      searchable: false
   exclude:
     - instructor/**
 
 site:
-  template: book-theme
   title: Modern Physics Laboratory
-  nav:
-    - title: Sources & Attribution
-      url: https://github.com/QuadriviumPress/modernPhysicsLab/blob/main/SOURCES.md
   actions:
     - title: GitHub
       url: https://github.com/QuadriviumPress/modernPhysicsLab
@@ -96,6 +87,5 @@ site:
     logo_dark: images/logo-dark.svg
     logo_alt: Crossed optical paths with a beamsplitter
     logo_text: Lab Manual
-    logo_url: /
     hide_authors: true
     style: css/custom.css

@@ -8,6 +8,8 @@ numbering:
 
 # Experiment 14 — A Cosmic-Ray Muon Telescope
 
+[Pre-lab](#review-14-pre-lab) · [Procedure](#review-14-procedure) · [Analysis](#review-14-analysis) · [Post-lab questions](#review-14-post-lab)
+
 :::{admonition} At a glance
 :class: seealso
 
@@ -170,6 +172,7 @@ expects about 15 ideal counts, or 26% counting uncertainty. The finite
 geometry needs an acceptance calculation, and cylindrical GM tubes
 cannot simply use their external cross section as $A$.
 
+(review-14-pre-lab)=
 ## Pre-lab
 
 :::{exercise}
@@ -236,6 +239,7 @@ active volumes can trigger a count; the optional absorber tests penetration.
 Rotate the complete rigid frame to set its zenith angle $\theta$.
 ```
 
+(review-14-procedure)=
 ## Procedure
 
 ### Before you build the telescope
@@ -328,6 +332,7 @@ or 37 hours before efficiency losses.
     transmitting most GeV muons. It does not measure a muon momentum
     spectrum or identify every surviving coincidence as a muon.
 
+(review-14-analysis)=
 ## Analysis
 
 ### Flux
@@ -417,6 +422,7 @@ $\gamma=\sqrt{1+(\gamma\beta)^2}$, then compare with a muon of
 $4\ \text{GeV}$ **total** energy. This is a conditional threshold from
 chosen assumptions, not a lower bound extracted from your telescope data.
 
+(review-14-post-lab)=
 ## Post-lab questions
 
 :::{exercise}

@@ -8,6 +8,8 @@ numbering:
 
 # Experiment 7 — The Quantum Eraser and Complementarity
 
+[Pre-lab](#review-07-pre-lab) · [Procedure](#review-07-procedure) · [Analysis](#review-07-analysis) · [Post-lab questions](#review-07-post-lab)
+
 :::{admonition} At a glance
 :class: seealso
 
@@ -135,6 +137,7 @@ and detector behavior must also be characterized. State the scope of the
 bright-beam result explicitly in your report.
 :::
 
+(review-07-pre-lab)=
 ## Pre-lab
 
 :::{exercise}
@@ -209,6 +212,7 @@ marked paths. The output analyzer selects subsets; at $45°$ to H/V, both
 paths contribute to the transmitted fringes.
 ```
 
+(review-07-procedure)=
 ## Procedure
 
 ### Before you add the polarizers
@@ -295,6 +299,7 @@ profiles and their sum.
     demonstration shows how blocking a path changes interference; it does
     not measure a single-photon interaction-free detection probability.
 
+(review-07-analysis)=
 ## Analysis
 
 ### Extracting visibility
@@ -373,6 +378,7 @@ a $100\ \text{keV}$ electron in a microscope it is not. Report both the
 non-relativistic and relativistic wavelengths at $100\ \text{keV}$ and quote
 the fractional difference.
 
+(review-07-post-lab)=
 ## Post-lab questions
 
 :::{exercise}

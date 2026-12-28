@@ -23,4 +23,11 @@ npm run check
 
 ## Presentation gap
 
-Experiments use `{exercise}` directives and do not attach a hidden `{solution}` dropdown. Solution markup is deferred.
+Experiment 5 includes a worked prediction with a dropdown solution. Keep assessed lab answers in the instructor notes. Regenerate the comparison panels with `python3 scripts/slit-comparison.py`.
+
+## Published site checks
+
+Both `build` and `check` run `myst-tools check-site`. Keep the published
+page slugs in `scripts/site-check.json` aligned with the TOC when renaming pages.
+For reviewed JPEG photographs, `npx myst-tools photos images/photo.jpg`
+writes a sibling AVIF. Preserve the original and its attribution.

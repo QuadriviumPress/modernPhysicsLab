@@ -8,6 +8,8 @@ numbering:
 
 # Experiment 5 — Diffraction and the Resolution Limit
 
+[Pre-lab](#review-05-pre-lab) · [Procedure](#review-05-procedure) · [Analysis](#review-05-analysis) · [Post-lab questions](#review-05-post-lab)
+
 :::{admonition} At a glance
 :class: seealso
 
@@ -54,6 +56,45 @@ $$
 I(\theta) = I_0\left[\frac{\sin\beta}{\beta}\right]^{2},
 \qquad \beta = \frac{\pi a \sin\theta}{\lambda} .
 $$ (eq-diff-single)
+
+```{card} Predict the width of the bright band
+:class: qp-prediction
+
+A 100 μm slit produces a central band 10 mm wide. You double the slit
+width while keeping the wavelength and screen distance fixed. Sketch the
+new band and mark its first two dark edges before comparing the curves.
+```
+
+`````{figure}
+:label: fig:exp05:slit-width
+
+````{grid} 1 1 2 2
+```{grid-item}
+![The 100 μm slit has first minima at −5 and +5 mm.](../images/slit-100.svg)
+```
+```{grid-item}
+![The 200 μm slit has first minima at −2.5 and +2.5 mm.](../images/slit-200.svg)
+```
+````
+
+Single-slit patterns for 500 nm light on a screen 1 m away in the
+small-angle approximation. Dashed lines mark the first minima. Each curve
+is divided by its own peak intensity, so the heights do not compare brightness.
+`````
+
+```{exercise}
+:label: ex:exp05:width
+
+Using {ref}`fig:exp05:slit-width`, predict the central width for a 250 μm slit.
+```
+
+```{solution} ex:exp05:width
+:label: sol:exp05:width
+:class: dropdown
+
+The first minima are at $x \approx \pm L\lambda/a$. The full width
+therefore scales as $1/a$, giving $10\,\mathrm{mm} \times 100/250 = 4\,\mathrm{mm}$.
+```
 
 The central maximum is twice as wide as the others and contains about 90% of
 the transmitted power. Narrowing the slit *widens* the pattern — the inverse
@@ -134,6 +175,7 @@ proof of this inequality: weak efficiency, disc cover layers, alignment, and
 limited angular coverage can also hide one. The nominal pitches are tabulated
 in this [Stony Brook optical-disc teaching project](https://www.stonybrook.edu/laser/_carolina/project/).
 
+(review-05-pre-lab)=
 ## Pre-lab
 
 :::{exercise}
@@ -198,6 +240,7 @@ an eye in the beam plane. Do not cut or peel discs. See [](#lab-safety).
 The transmission-diffraction bench for the slit, aperture, and grating. Measure large angles with a rotating detector or protractor. Optical discs require a separate reflection layout, with the diffracted orders detected on the **incident** side.
 ```
 
+(review-05-procedure)=
 ## Procedure
 
 ### Before you take diffraction data
@@ -219,6 +262,16 @@ The transmission-diffraction bench for the slit, aperture, and grating. Measure 
   before changing the apparatus; do not infer unseen orders from a diagram.
 
 ### Part A — Single slit
+
+```{card} Predict the change in fringe spacing
+:class: qp-prediction
+
+Choose two known slits. With the wavelength and screen distance fixed,
+predict the ratio of the central maximum widths for the narrower and wider
+slits. Record which width you put in the numerator. After step 4, compare
+your prediction with the ratio of the measured distances between the first
+dark fringes on either side of the center.
+```
 
 1. Set $L \approx 2\ \text{m}$ and illuminate a slit of known width.
 2. Record the positions of visible minima on both sides of the center, through
@@ -286,6 +339,7 @@ your widest and narrowest slits give patterns of the expected *relative*
     plus iris calibration and geometry uncertainty; a visual threshold is not
     a direct measurement of the ideal Rayleigh boundary.
 
+(review-05-analysis)=
 ## Analysis
 
 ### Slit width from minima
@@ -348,6 +402,7 @@ Report the ratio measured/predicted with the uncertainties you can support.
 Discuss pinhole size, eye optics, pupil diameter, brightness, and observer
 judgment before interpreting disagreement with the ideal criterion.
 
+(review-05-post-lab)=
 ## Post-lab questions
 
 :::{exercise}
