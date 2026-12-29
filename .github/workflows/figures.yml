@@ -25,3 +25,4 @@ jobs:
     uses: QuadriviumPress/bindery/.github/workflows/figures.yml@main
     with:
       python-version: "3.14"
+      pillow-headers: true
