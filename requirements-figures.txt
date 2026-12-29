@@ -9,6 +9,6 @@ packaging==26.4
 pyparsing==3.3.4
 python-dateutil==4.0.0
 six==1.17.0
-# End Bindery renderer pins
 pillow==13.0.0
 scipy==1.18.1
+# End Bindery renderer pins
