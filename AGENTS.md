@@ -25,7 +25,7 @@ npm run check
 
 ## Intentional differences
 
-- `verify` runs `node scripts/verify-book.mjs`.
+- `verify` runs `myst-tools structure` for labels, references, links, images, footnotes and fences. `check:project` (`scripts/verify-book.mjs`) holds the checks that only this book needs: the theory and apparatus figures of each experiment.
 - Experiments live under `experiments/`, not `chapters/ch-NN-slug.md`. Instructor notes stay in `instructor/` and are excluded from the student build.
 - No media plugins. The handouts do not embed simulations, animations, video, or H5P activities.
 
