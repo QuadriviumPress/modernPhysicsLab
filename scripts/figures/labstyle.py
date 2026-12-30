@@ -19,6 +19,8 @@ import matplotlib.pyplot as plt
 import numpy as np
 from matplotlib.patches import Arc, Circle, FancyBboxPatch, Polygon, Rectangle, Wedge
 
+from figure_output import save_illustration
+
 IMAGES = Path(__file__).resolve().parents[2] / "images"
 
 # Palette shared with the Modern Physics textbook figures.
@@ -65,18 +67,7 @@ def use_style():
 
 def save(fig, name):
     """Save *fig* as ``images/<name>.svg`` and report the byte size."""
-    IMAGES.mkdir(exist_ok=True)
-    path = IMAGES / f"{name}.svg"
-    fig.savefig(
-        path,
-        format="svg",
-        bbox_inches="tight",
-        pad_inches=0.12,
-        metadata={"Date": "2026-01-01"},
-    )
-    plt.close(fig)
-    print(f"  wrote {path.relative_to(IMAGES.parent)}  ({path.stat().st_size // 1024} KB)")
-    return path
+    return save_illustration(fig, name, IMAGES)
 
 
 def new_ax(figsize=(7.2, 4.2)):
