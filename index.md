@@ -129,3 +129,10 @@ naming the specific hazard and control. Follow the institution's approved
 procedures for the actual equipment, and read
 [](#lab-safety) before Week 1.
 :::
+
+## Downloadable editions
+
+<!-- export-downloads:start -->
+The published site lists the available PDF and Word editions here, with their
+export dates and source revisions. The website may contain more recent changes.
+<!-- export-downloads:end -->
