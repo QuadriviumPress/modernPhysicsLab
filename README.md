@@ -14,7 +14,7 @@ front-matter/               safety, notebook, uncertainty, Python, rubric
 experiments/                exp-01 … exp-14, the student handouts
 instructor/                 expected values, prep notes, bill of materials
                             (excluded from the student build)
-css/ images/ pwa/           site mark, stylesheet, and offline shell
+css/ images/                site mark and stylesheet
 ```
 
 ## Build
