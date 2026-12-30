@@ -68,14 +68,9 @@ new band and mark its first two dark edges before comparing the curves.
 `````{figure}
 :label: fig:exp05:slit-width
 
-````{grid} 1 1 2 2
-```{grid-item}
 ![The 100 μm slit has first minima at −5 and +5 mm.](../images/slit-100.svg)
-```
-```{grid-item}
+
 ![The 200 μm slit has first minima at −2.5 and +2.5 mm.](../images/slit-200.svg)
-```
-````
 
 Single-slit patterns for 500 nm light on a screen 1 m away in the
 small-angle approximation. Dashed lines mark the first minima. Each curve

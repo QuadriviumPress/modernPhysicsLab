@@ -18,6 +18,10 @@ project:
     - Python
     - uncertainty analysis
   subject: Physics
+  # Bindery media configuration
+  plugins:
+    - node_modules/@quadriviumpress/myst-media/export.mjs
+  # End Bindery media configuration
   authors:
     - name: Martin Veillette
       corresponding: true
@@ -25,8 +29,75 @@ project:
   license: CC-BY-NC-SA-4.0
   open_access: true
   github: QuadriviumPress/modernPhysicsLab
+  thumbnail: images/social-card.png
 
   # Expanded on first use; render as hover tooltips on the website.
+  error_rules:
+    - id: static-action-file-copied
+      severity: warn
+    - rule: link-resolves
+      severity: ignore
+      keys:
+        - "{http,https}://**"
+    - rule: doi-link-valid
+      severity: ignore
+  downloads:
+    - file: exports/modern-physics-lab.pdf
+      title: Download the book (PDF)
+      static: true
+    - file: exports/modern-physics-lab.docx
+      title: Download the book (Word)
+      static: true
+  exports:
+    - id: book
+      format: pdf+tex
+      template: ./templates/book
+      output: exports/modern-physics-lab.pdf
+      articles:
+        - title: "Before You Start"
+          level: -1
+        - file: front-matter/01-how-to-use-this-manual.md
+          level: 0
+        - file: front-matter/02-laboratory-safety.md
+          level: 0
+        - file: front-matter/03-the-laboratory-notebook.md
+          level: 0
+        - file: front-matter/04-uncertainty-and-curve-fitting.md
+          level: 0
+        - file: front-matter/05-python-toolkit.md
+          level: 0
+        - file: front-matter/06-grading-rubric.md
+          level: 0
+        - title: "Experiments"
+          level: -1
+        - file: experiments/exp-01-michelson-interferometer.md
+          level: 0
+        - file: experiments/exp-02-speed-of-light.md
+          level: 0
+        - file: experiments/exp-03-relativistic-beta-electrons.md
+          level: 0
+        - file: experiments/exp-04-interference-of-light.md
+          level: 0
+        - file: experiments/exp-05-diffraction-and-resolution.md
+          level: 0
+        - file: experiments/exp-06-plancks-constant-from-leds.md
+          level: 0
+        - file: experiments/exp-07-quantum-eraser.md
+          level: 0
+        - file: experiments/exp-08-tunneling-by-ftir.md
+          level: 0
+        - file: experiments/exp-09-eigenmodes-in-two-dimensions.md
+          level: 0
+        - file: experiments/exp-10-balmer-series-and-rydberg.md
+          level: 0
+        - file: experiments/exp-11-alkali-spectra-quantum-defect.md
+          level: 0
+        - file: experiments/exp-12-molecular-fluorescence.md
+          level: 0
+        - file: experiments/exp-13-counting-statistics-and-half-life.md
+          level: 0
+        - file: experiments/exp-14-cosmic-ray-muon-telescope.md
+          level: 0
   abbreviations:
     GM: Geiger-Müller
     ADC: analog-to-digital converter
@@ -90,3 +161,10 @@ site:
     logo_text: Lab Manual
     hide_authors: true
     style: css/custom.css
+  nav:
+    - title: Book catalogue
+      url: https://quadriviumpress.github.io/
+    - title: Sources & Attribution
+      url: /sources
+    - title: Contribute
+      url: https://github.com/QuadriviumPress/modernPhysicsLab/issues/new?labels=correction
