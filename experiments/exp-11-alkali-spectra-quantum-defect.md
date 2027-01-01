@@ -10,6 +10,12 @@ numbering:
 
 [Pre-lab](#review-11-pre-lab) · [Procedure](#review-11-procedure) · [Analysis](#review-11-analysis) · [Post-lab questions](#review-11-post-lab)
 
+```{tip} Notebook prompt
+:class: qp-chapter
+
+Record each tentative line identification separately from the measured wavelength. Flag any unresolved pairs.
+```
+
 :::{admonition} At a glance
 :class: seealso
 

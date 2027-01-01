@@ -10,6 +10,12 @@ numbering:
 
 [Pre-lab](#review-14-pre-lab) · [Procedure](#review-14-procedure) · [Analysis](#review-14-analysis) · [Post-lab questions](#review-14-post-lab)
 
+```{tip} Notebook prompt
+:class: qp-chapter
+
+Sketch the detector geometry. Record the angle convention, counting duration and coincidence window for each run.
+```
+
 :::{admonition} At a glance
 :class: seealso
 

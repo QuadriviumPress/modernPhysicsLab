@@ -10,6 +10,12 @@ numbering:
 
 [Pre-lab](#review-02-pre-lab) · [Procedure](#review-02-procedure) · [Analysis](#review-02-analysis) · [Post-lab questions](#review-02-post-lab)
 
+```{tip} Notebook prompt
+:class: qp-chapter
+
+Draw the two signal paths. Label which parts of the measured delay are common to both configurations.
+```
+
 :::{admonition} At a glance
 :class: seealso
 

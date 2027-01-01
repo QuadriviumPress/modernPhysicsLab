@@ -10,6 +10,12 @@ numbering:
 
 [Pre-lab](#review-01-pre-lab) · [Procedure](#review-01-procedure) · [Analysis](#review-01-analysis) · [Post-lab questions](#review-01-post-lab)
 
+```{tip} Notebook prompt
+:class: qp-chapter
+
+Sketch the mirror positions and mark the reference fringe. Record the direction of each scan alongside its count.
+```
+
 :::{admonition} At a glance
 :class: seealso
 

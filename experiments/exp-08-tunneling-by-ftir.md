@@ -10,6 +10,12 @@ numbering:
 
 [Pre-lab](#review-08-pre-lab) · [Procedure](#review-08-procedure) · [Analysis](#review-08-analysis) · [Post-lab questions](#review-08-post-lab)
 
+```{tip} Notebook prompt
+:class: qp-chapter
+
+Record the image scale and reference position before comparing intensity profiles from different regions.
+```
+
 :::{admonition} At a glance
 :class: seealso
 

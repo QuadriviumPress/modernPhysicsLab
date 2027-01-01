@@ -10,6 +10,12 @@ numbering:
 
 [Pre-lab](#review-03-pre-lab) · [Procedure](#review-03-procedure) · [Analysis](#review-03-analysis) · [Post-lab questions](#review-03-post-lab)
 
+```{tip} Notebook prompt
+:class: qp-chapter
+
+Keep a separate row for background counts. Include the counting interval and absorber thickness units in the table headings.
+```
+
 :::{admonition} At a glance
 :class: seealso
 

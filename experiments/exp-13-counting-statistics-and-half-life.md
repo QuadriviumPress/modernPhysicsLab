@@ -10,6 +10,12 @@ numbering:
 
 [Pre-lab](#review-13-pre-lab) · [Procedure](#review-13-procedure) · [Analysis](#review-13-analysis) · [Post-lab questions](#review-13-post-lab)
 
+```{tip} Notebook prompt
+:class: qp-chapter
+
+Record the start and end of every counting interval relative to a common time origin.
+```
+
 :::{admonition} At a glance
 :class: seealso
 

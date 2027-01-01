@@ -10,6 +10,12 @@ numbering:
 
 [Pre-lab](#review-05-pre-lab) · [Procedure](#review-05-procedure) · [Analysis](#review-05-analysis) · [Post-lab questions](#review-05-post-lab)
 
+```{tip} Notebook prompt
+:class: qp-chapter
+
+Save one uncropped diffraction image with its scale. Record how you identified the center and first minimum.
+```
+
 :::{admonition} At a glance
 :class: seealso
 

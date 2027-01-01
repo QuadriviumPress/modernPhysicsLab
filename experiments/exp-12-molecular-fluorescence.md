@@ -10,6 +10,12 @@ numbering:
 
 [Pre-lab](#review-12-pre-lab) · [Procedure](#review-12-procedure) · [Analysis](#review-12-analysis) · [Post-lab questions](#review-12-post-lab)
 
+```{tip} Notebook prompt
+:class: qp-chapter
+
+Label the blank and sample spectra with their acquisition settings. Note which settings stayed fixed.
+```
+
 :::{admonition} At a glance
 :class: seealso
 

@@ -10,6 +10,12 @@ numbering:
 
 [Pre-lab](#review-07-pre-lab) · [Procedure](#review-07-procedure) · [Analysis](#review-07-analysis) · [Post-lab questions](#review-07-post-lab)
 
+```{tip} Notebook prompt
+:class: qp-chapter
+
+Sketch the analyzer orientations and label the angular zero. Use the same labels on the corresponding data files.
+```
+
 :::{admonition} At a glance
 :class: seealso
 

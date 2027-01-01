@@ -10,6 +10,12 @@ numbering:
 
 [Pre-lab](#review-04-pre-lab) · [Procedure](#review-04-procedure) · [Analysis](#review-04-analysis) · [Post-lab questions](#review-04-post-lab)
 
+```{tip} Notebook prompt
+:class: qp-chapter
+
+Mark the center of the pattern on a copy of your image. Record how you assigned positive and negative fringe orders.
+```
+
 :::{admonition} At a glance
 :class: seealso
 

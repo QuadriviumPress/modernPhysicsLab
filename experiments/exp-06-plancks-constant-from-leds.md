@@ -10,6 +10,12 @@ numbering:
 
 [Pre-lab](#review-06-pre-lab) · [Procedure](#review-06-procedure) · [Analysis](#review-06-analysis) · [Post-lab questions](#review-06-post-lab)
 
+```{tip} Notebook prompt
+:class: qp-chapter
+
+Give each LED a consistent identifier in both the electrical and spectral data tables.
+```
+
 :::{admonition} At a glance
 :class: seealso
 

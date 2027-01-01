@@ -21,6 +21,34 @@ and [Laboratory Safety](front-matter/02-laboratory-safety.md) before the
 before coming to the bench. Use your measurements for the analysis and
 post-lab questions.
 
+## Quick review
+
+Try each question before opening it. Follow the link inside to review the topic.
+
+```{admonition} How can you correct a recorded value while keeping the measurement traceable?
+:class: dropdown qp-review
+
+Keep the original entry legible. Record the correction and its reason beside it so a reader can reconstruct what changed.
+
+[Review laboratory notebooks](front-matter/03-the-laboratory-notebook.md)
+```
+
+```{admonition} Does averaging many readings remove a fixed zero offset?
+:class: dropdown qp-review
+
+The offset affects every reading in the same direction. Averaging can reduce random scatter, but the offset remains in the mean.
+
+[Review measurement uncertainty](front-matter/04-uncertainty-and-curve-fitting.md)
+```
+
+```{admonition} What might a curved pattern in the residuals of a straight-line fit tell you?
+:class: dropdown qp-review
+
+The pattern suggests systematic variation that the line misses. Check the model and the instrument response before interpreting the fitted slope.
+
+[Review curve fitting](front-matter/04-uncertainty-and-curve-fitting.md)
+```
+
 ## The schedule
 
 ```{list-table} Weekly experiments and the chapter each accompanies

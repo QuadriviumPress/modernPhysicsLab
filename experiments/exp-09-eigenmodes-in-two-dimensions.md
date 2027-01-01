@@ -10,6 +10,12 @@ numbering:
 
 [Pre-lab](#review-09-pre-lab) · [Procedure](#review-09-procedure) · [Analysis](#review-09-analysis) · [Post-lab questions](#review-09-post-lab)
 
+```{tip} Notebook prompt
+:class: qp-chapter
+
+Pair each resonance frequency with a sketch of its nodal pattern. Mark the orientation of the apparatus on every sketch.
+```
+
 :::{admonition} At a glance
 :class: seealso
 

@@ -10,6 +10,12 @@ numbering:
 
 [Pre-lab](#review-10-pre-lab) · [Procedure](#review-10-procedure) · [Analysis](#review-10-analysis) · [Post-lab questions](#review-10-post-lab)
 
+```{tip} Notebook prompt
+:class: qp-chapter
+
+Separate calibration lines from unknown lines in your table. Leave room for residuals in wavelength units.
+```
+
 :::{admonition} At a glance
 :class: seealso
 
