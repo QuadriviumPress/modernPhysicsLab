@@ -1,9 +1,8 @@
 import fs from 'node:fs';
 import path from 'node:path';
-import { root } from '@quadriviumpress/myst-tools/verify';
 
 const errors = [];
-const experimentDir = path.join(root, 'experiments');
+const experimentDir = path.resolve('experiments');
 const experimentFiles = fs.readdirSync(experimentDir)
   .filter((file) => file.endsWith('.md'))
   .sort();
@@ -32,7 +31,7 @@ for (const file of experimentFiles) {
 
   for (const [, relativeImage, body] of figures) {
     const imagePath = path.resolve(experimentDir, relativeImage.trim());
-    const displayPath = path.relative(root, imagePath);
+    const displayPath = path.relative(process.cwd(), imagePath);
     if (!fs.existsSync(imagePath)) {
       errors.push(`${file} references missing figure ${displayPath}`);
       continue;
@@ -58,4 +57,4 @@ for (const file of experimentFiles) {
 
 if (errors.length) throw new Error(errors.join('\n'));
 
-console.log(`Book structure, MyST metadata, and ${experimentFiles.length * 2} apparatus and theory figures plus the slit comparison are valid.`);
+console.log(`${experimentFiles.length * 2} apparatus and theory figures plus the slit comparison are valid.`);
