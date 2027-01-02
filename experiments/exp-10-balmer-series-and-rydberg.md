@@ -8,7 +8,7 @@ numbering:
 
 # Experiment 10 — The Balmer Series and the Rydberg Constant
 
-[Pre-lab](#review-10-pre-lab) · [Procedure](#review-10-procedure) · [Analysis](#review-10-analysis) · [Post-lab questions](#review-10-post-lab)
+[Objectives](#goals-10) · [Pre-lab](#review-10-pre-lab) · [Procedure](#review-10-procedure) · [Analysis](#review-10-analysis) · [Post-lab questions](#review-10-post-lab) · [Before you move on](#check-10)
 
 ```{tip} Notebook prompt
 :class: qp-chapter
@@ -25,6 +25,7 @@ Separate calibration lines from unknown lines in your table. Leave room for resi
 **Report** **Full report** — this is one of the three
 :::
 
+(goals-10)=
 ## Objectives
 
 By the end of this experiment you should be able to:
@@ -405,3 +406,10 @@ instrument's measured width and resolving power.
   objective will show them, and identifying the Balmer series in Vega with the
   calibration you built today is one of the more satisfying evenings available
   to an undergraduate.
+
+(check-10)=
+## Before you move on
+
+Which measured lines most strongly constrain the fitted constant?
+
+Next · [Experiment 11 — Alkali Spectra, Screening, and the Quantum Defect](exp-11-alkali-spectra-quantum-defect.md)

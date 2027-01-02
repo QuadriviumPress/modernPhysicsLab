@@ -8,7 +8,7 @@ numbering:
 
 # Experiment 4 — Interference of Light
 
-[Pre-lab](#review-04-pre-lab) · [Procedure](#review-04-procedure) · [Analysis](#review-04-analysis) · [Post-lab questions](#review-04-post-lab)
+[Objectives](#goals-04) · [Pre-lab](#review-04-pre-lab) · [Procedure](#review-04-procedure) · [Analysis](#review-04-analysis) · [Post-lab questions](#review-04-post-lab) · [Before you move on](#check-04)
 
 ```{tip} Notebook prompt
 :class: qp-chapter
@@ -25,6 +25,7 @@ Mark the center of the pattern on a copy of your image. Record how you assigned 
 **Report** **Full report** — this is one of the three
 :::
 
+(goals-04)=
 ## Objectives
 
 By the end of this experiment you should be able to:
@@ -434,3 +435,10 @@ what it does not predict.
   two-source interference from *one* source, with the mirror image acting as
   the second slit — and the fringe at the mirror surface is dark, not bright,
   which is a direct measurement of the $\pi$ phase shift on reflection.
+
+(check-04)=
+## Before you move on
+
+Which fringe did you call the origin, and how would a different choice affect the fit?
+
+Next · [Experiment 5 — Diffraction and the Resolution Limit](exp-05-diffraction-and-resolution.md)

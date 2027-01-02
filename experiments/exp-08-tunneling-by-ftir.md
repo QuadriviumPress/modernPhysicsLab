@@ -8,7 +8,7 @@ numbering:
 
 # Experiment 8 — Tunneling by Frustrated Total Internal Reflection
 
-[Pre-lab](#review-08-pre-lab) · [Procedure](#review-08-procedure) · [Analysis](#review-08-analysis) · [Post-lab questions](#review-08-post-lab)
+[Objectives](#goals-08) · [Pre-lab](#review-08-pre-lab) · [Procedure](#review-08-procedure) · [Analysis](#review-08-analysis) · [Post-lab questions](#review-08-post-lab) · [Before you move on](#check-08)
 
 ```{tip} Notebook prompt
 :class: qp-chapter
@@ -25,6 +25,7 @@ Record the image scale and reference position before comparing intensity profile
 **Report** Short
 :::
 
+(goals-08)=
 ## Objectives
 
 By the end of this experiment you should be able to:
@@ -443,3 +444,10 @@ one quantum property that this bright-beam optical experiment cannot test.
   $\kappa$ as a function of $\theta$ from just above $\theta_c$ to $60°$.
   Fitting the whole $\kappa(\theta)$ curve to [](#eq-ftir-kappa) gives the
   refractive index of the prism as a fitted parameter.
+
+(check-08)=
+## Before you move on
+
+Separate the uncertainty in the gap setting from the scatter in the measured intensity.
+
+Next · [Experiment 9 — Eigenmodes, Degeneracy, and Nodal Patterns](exp-09-eigenmodes-in-two-dimensions.md)

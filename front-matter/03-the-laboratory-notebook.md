@@ -17,6 +17,7 @@ believe the number, and know how much to believe it?*
 
 ---
 
+(quick-review-1)=
 ## The notebook
 
 Use a bound notebook with numbered pages — not a spiral pad, not loose sheets,

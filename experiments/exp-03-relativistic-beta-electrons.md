@@ -8,7 +8,7 @@ numbering:
 
 # Experiment 3 — Relativistic Electrons from Beta Decay
 
-[Pre-lab](#review-03-pre-lab) · [Procedure](#review-03-procedure) · [Analysis](#review-03-analysis) · [Post-lab questions](#review-03-post-lab)
+[Objectives](#goals-03) · [Pre-lab](#review-03-pre-lab) · [Procedure](#review-03-procedure) · [Analysis](#review-03-analysis) · [Post-lab questions](#review-03-post-lab) · [Before you move on](#check-03)
 
 ```{tip} Notebook prompt
 :class: qp-chapter
@@ -25,6 +25,7 @@ Keep a separate row for background counts. Include the counting interval and abs
 **Report** Short
 :::
 
+(goals-03)=
 ## Objectives
 
 By the end of this experiment you should be able to:
@@ -484,3 +485,10 @@ range method does not? Under what circumstances would it be the better choice?
   plot, subject to detector resolution and calibration. Precision neutrino-mass
   experiments require much finer control of the spectrum near an endpoint
   than this teaching apparatus provides.
+
+(check-03)=
+## Before you move on
+
+Record how you converted the detector reading into an energy and where the calibration came from.
+
+Next · [Experiment 4 — Interference of Light](exp-04-interference-of-light.md)

@@ -8,7 +8,7 @@ numbering:
 
 # Experiment 1 — The Michelson Interferometer and the Ether Null Result
 
-[Pre-lab](#review-01-pre-lab) · [Procedure](#review-01-procedure) · [Analysis](#review-01-analysis) · [Post-lab questions](#review-01-post-lab)
+[Objectives](#goals-01) · [Pre-lab](#review-01-pre-lab) · [Procedure](#review-01-procedure) · [Analysis](#review-01-analysis) · [Post-lab questions](#review-01-post-lab) · [Before you move on](#check-01)
 
 ```{tip} Notebook prompt
 :class: qp-chapter
@@ -25,6 +25,7 @@ Sketch the mirror positions and mark the reference fringe. Record the direction 
 **Report** Short
 :::
 
+(goals-01)=
 ## Objectives
 
 By the end of this experiment you should be able to:
@@ -408,3 +409,10 @@ did physicists nonetheless find it unsatisfactory, and what did Einstein's
   splitting $\Delta\lambda = \lambda^2/(2\Delta d)$ — a $0.6\ \text{nm}$
   splitting measured with a micrometer, and a preview of
   [](#exp-quantum-defect).
+
+(check-01)=
+## Before you move on
+
+Can a partner reconstruct your fringe count and mirror displacement from your notebook?
+
+Next · [Experiment 2 — The Speed of Light](exp-02-speed-of-light.md)

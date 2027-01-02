@@ -8,7 +8,7 @@ numbering:
 
 # Experiment 11 — Alkali Spectra, Screening, and the Quantum Defect
 
-[Pre-lab](#review-11-pre-lab) · [Procedure](#review-11-procedure) · [Analysis](#review-11-analysis) · [Post-lab questions](#review-11-post-lab)
+[Objectives](#goals-11) · [Pre-lab](#review-11-pre-lab) · [Procedure](#review-11-procedure) · [Analysis](#review-11-analysis) · [Post-lab questions](#review-11-post-lab) · [Before you move on](#check-11)
 
 ```{tip} Notebook prompt
 :class: qp-chapter
@@ -25,6 +25,7 @@ Record each tentative line identification separately from the measured wavelengt
 **Report** Short
 :::
 
+(goals-11)=
 ## Objectives
 
 By the end of this experiment you should be able to:
@@ -473,3 +474,10 @@ constant?
   energies to determine the ionization limit and examine how its quantum
   defect changes with $n$; a visible-only scan of the D and weak pairs does
   not establish the series limit.
+
+(check-11)=
+## Before you move on
+
+Document how you paired each line with its transition before fitting.
+
+Next · [Experiment 12 — Molecular Fluorescence, the Stokes Shift, and Franck–Condon](exp-12-molecular-fluorescence.md)

@@ -8,7 +8,7 @@ numbering:
 
 # Experiment 6 — Planck's Constant from Light-Emitting Diodes
 
-[Pre-lab](#review-06-pre-lab) · [Procedure](#review-06-procedure) · [Analysis](#review-06-analysis) · [Post-lab questions](#review-06-post-lab)
+[Objectives](#goals-06) · [Pre-lab](#review-06-pre-lab) · [Procedure](#review-06-procedure) · [Analysis](#review-06-analysis) · [Post-lab questions](#review-06-post-lab) · [Before you move on](#check-06)
 
 ```{tip} Notebook prompt
 :class: qp-chapter
@@ -25,6 +25,7 @@ Give each LED a consistent identifier in both the electrical and spectral data t
 **Report** Short
 :::
 
+(goals-06)=
 ## Objectives
 
 By the end of this experiment you should be able to:
@@ -470,3 +471,10 @@ photoelectric experiment establish that the LED experiment does not?
   carries a great deal of leverage on the fitted slope. Measuring its spectrum
   requires a spectrometer that reaches into the near infrared — check the
   kit's range before you trust the peak.
+
+(check-06)=
+## Before you move on
+
+Check the units of both axes before interpreting the fitted slope.
+
+Next · [Experiment 7 — The Quantum Eraser and Complementarity](exp-07-quantum-eraser.md)

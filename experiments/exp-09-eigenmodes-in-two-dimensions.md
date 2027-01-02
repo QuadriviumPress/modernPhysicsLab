@@ -8,7 +8,7 @@ numbering:
 
 # Experiment 9 — Eigenmodes, Degeneracy, and Nodal Patterns
 
-[Pre-lab](#review-09-pre-lab) · [Procedure](#review-09-procedure) · [Analysis](#review-09-analysis) · [Post-lab questions](#review-09-post-lab)
+[Objectives](#goals-09) · [Pre-lab](#review-09-pre-lab) · [Procedure](#review-09-procedure) · [Analysis](#review-09-analysis) · [Post-lab questions](#review-09-post-lab) · [Before you move on](#check-09)
 
 ```{tip} Notebook prompt
 :class: qp-chapter
@@ -25,6 +25,7 @@ Pair each resonance frequency with a sketch of its nodal pattern. Mark the orien
 **Report** Short
 :::
 
+(goals-09)=
 ## Objectives
 
 By the end of this experiment you should be able to:
@@ -446,3 +447,10 @@ Coulomb-specific degeneracy is lost. You will examine this in Week 11.
   Lorentzian mode, $\Delta f\,\tau_E\approx1/(2\pi)$. State the linewidth
   and decay-time definitions: this is a classical Fourier/damping
   relation, not a measurement of a quantum uncertainty principle.
+
+(check-09)=
+## Before you move on
+
+Label the nodal lines on one measured pattern and record how you assigned the mode.
+
+Next · [Experiment 10 — The Balmer Series and the Rydberg Constant](exp-10-balmer-series-and-rydberg.md)

@@ -10,6 +10,7 @@ Every experiment in this manual ends in a number with an uncertainty. This
 section is the reference for how that uncertainty is obtained. Read it once
 now, and come back to it in Weeks 3, 6, and 13, where it does the most work.
 
+(quick-review-2)=
 ## What an uncertainty means
 
 A result quoted as $x = 633.4 \pm 0.8\ \text{nm}$ needs a stated meaning for
@@ -146,6 +147,7 @@ example, generally do not meet that assumption. This formula also assumes
 independent $y_i$ errors and negligible uncertainty in $x_i$; revisit the fit
 method if either assumption fails.
 
+(quick-review-3)=
 ### Reading the fit
 
 Three numbers come out, and all three matter.

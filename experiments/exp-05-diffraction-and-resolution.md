@@ -8,7 +8,7 @@ numbering:
 
 # Experiment 5 — Diffraction and the Resolution Limit
 
-[Pre-lab](#review-05-pre-lab) · [Procedure](#review-05-procedure) · [Analysis](#review-05-analysis) · [Post-lab questions](#review-05-post-lab)
+[Objectives](#goals-05) · [Pre-lab](#review-05-pre-lab) · [Procedure](#review-05-procedure) · [Analysis](#review-05-analysis) · [Post-lab questions](#review-05-post-lab) · [Before you move on](#check-05)
 
 ```{tip} Notebook prompt
 :class: qp-chapter
@@ -25,6 +25,7 @@ Save one uncropped diffraction image with its scale. Record how you identified t
 **Report** Short
 :::
 
+(goals-05)=
 ## Objectives
 
 By the end of this experiment you should be able to:
@@ -471,3 +472,10 @@ possible structures, reflections, or alignment effects to check.
   advanced in 1818 as a *reductio ad absurdum* against Fresnel's wave theory,
   and then observed. It requires a clean beam and a good circular edge, and it
   is worth the trouble.
+
+(check-05)=
+## Before you move on
+
+Record the criterion you used to decide whether two features were resolved.
+
+Next · [Experiment 6 — Planck's Constant from Light-Emitting Diodes](exp-06-plancks-constant-from-leds.md)

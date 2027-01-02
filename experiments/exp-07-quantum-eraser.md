@@ -8,7 +8,7 @@ numbering:
 
 # Experiment 7 — The Quantum Eraser and Complementarity
 
-[Pre-lab](#review-07-pre-lab) · [Procedure](#review-07-procedure) · [Analysis](#review-07-analysis) · [Post-lab questions](#review-07-post-lab)
+[Objectives](#goals-07) · [Pre-lab](#review-07-pre-lab) · [Procedure](#review-07-procedure) · [Analysis](#review-07-analysis) · [Post-lab questions](#review-07-post-lab) · [Before you move on](#check-07)
 
 ```{tip} Notebook prompt
 :class: qp-chapter
@@ -26,6 +26,7 @@ mounted double-slit and analyzer, camera
 **Report** Short
 :::
 
+(goals-07)=
 ## Objectives
 
 By the end of this experiment you should be able to:
@@ -457,3 +458,10 @@ these demands with electron diffraction from a crystal.
   source still has laser photon statistics. For a claim about nonclassical
   single photons, add a characterized heralded or emitter-based source and
   an appropriate source-statistics measurement.
+
+(check-07)=
+## Before you move on
+
+Can you match every count to a recorded analyzer setting and acquisition time?
+
+Next · [Experiment 8 — Tunneling by Frustrated Total Internal Reflection](exp-08-tunneling-by-ftir.md)

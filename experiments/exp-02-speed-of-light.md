@@ -8,7 +8,7 @@ numbering:
 
 # Experiment 2 — The Speed of Light
 
-[Pre-lab](#review-02-pre-lab) · [Procedure](#review-02-procedure) · [Analysis](#review-02-analysis) · [Post-lab questions](#review-02-post-lab)
+[Objectives](#goals-02) · [Pre-lab](#review-02-pre-lab) · [Procedure](#review-02-procedure) · [Analysis](#review-02-analysis) · [Post-lab questions](#review-02-post-lab) · [Before you move on](#check-02)
 
 ```{tip} Notebook prompt
 :class: qp-chapter
@@ -25,6 +25,7 @@ Draw the two signal paths. Label which parts of the measured delay are common to
 **Report** Short
 :::
 
+(goals-02)=
 ## Objectives
 
 By the end of this experiment you should be able to:
@@ -380,3 +381,10 @@ source you would need.
   times of Io over a year. Fitting the residual against Earth–Jupiter distance
   reproduces the 1676 measurement in an afternoon of Python and no apparatus
   at all.
+
+(check-02)=
+## Before you move on
+
+Mark the two endpoints of the light path and check which distance enters your timing calculation.
+
+Next · [Experiment 3 — Relativistic Electrons from Beta Decay](exp-03-relativistic-beta-electrons.md)

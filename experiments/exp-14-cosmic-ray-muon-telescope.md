@@ -8,7 +8,7 @@ numbering:
 
 # Experiment 14 — A Cosmic-Ray Muon Telescope
 
-[Pre-lab](#review-14-pre-lab) · [Procedure](#review-14-procedure) · [Analysis](#review-14-analysis) · [Post-lab questions](#review-14-post-lab)
+[Objectives](#goals-14) · [Pre-lab](#review-14-pre-lab) · [Procedure](#review-14-procedure) · [Analysis](#review-14-analysis) · [Post-lab questions](#review-14-post-lab) · [Before you move on](#check-14)
 
 ```{tip} Notebook prompt
 :class: qp-chapter
@@ -25,6 +25,7 @@ Sketch the detector geometry. Record the angle convention, counting duration and
 **Report** **Full report** — this is one of the three
 :::
 
+(goals-14)=
 ## Objectives
 
 By the end of this experiment you should be able to:
@@ -502,3 +503,8 @@ production, and exposure controls needed for a modern version.
   trigger. Measure timing response and accidental delayed pairs before
   fitting a lifetime. A GM tube's recovery time and this two-tube layout
   cannot reliably resolve a 2.2 $\mu\text{s}$ stopped-muon decay.
+
+(check-14)=
+## Before you move on
+
+Record the coincidence window and live time needed to reproduce your reported rate.

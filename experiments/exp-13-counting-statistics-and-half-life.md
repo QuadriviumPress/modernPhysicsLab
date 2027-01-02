@@ -8,7 +8,7 @@ numbering:
 
 # Experiment 13 — Counting Statistics, Half-Life, and Gamma Attenuation
 
-[Pre-lab](#review-13-pre-lab) · [Procedure](#review-13-procedure) · [Analysis](#review-13-analysis) · [Post-lab questions](#review-13-post-lab)
+[Objectives](#goals-13) · [Pre-lab](#review-13-pre-lab) · [Procedure](#review-13-procedure) · [Analysis](#review-13-analysis) · [Post-lab questions](#review-13-post-lab) · [Before you move on](#check-13)
 
 ```{tip} Notebook prompt
 :class: qp-chapter
@@ -25,6 +25,7 @@ Record the start and end of every counting interval relative to a common time or
 **Report** Short
 :::
 
+(goals-13)=
 ## Objectives
 
 By the end of this experiment you should be able to:
@@ -447,3 +448,10 @@ actually setting that uncertainty, and what would and would not reduce it.
   the $662\ \text{keV}$ photopeak from the Compton continuum and edge, letting
   you verify the Compton formula from Chapter 6 with the same source. Compute
   the expected Compton edge at $478\ \text{keV}$ and look for it.
+
+(check-13)=
+## Before you move on
+
+Compare the observed spread with the prediction of your counting model.
+
+Next · [Experiment 14 — A Cosmic-Ray Muon Telescope](exp-14-cosmic-ray-muon-telescope.md)

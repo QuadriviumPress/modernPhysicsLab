@@ -13,6 +13,10 @@ especially the Week 14 muon telescope, need runs outside that period; arrange
 these with the instructor. The experiments use apparatus that a small
 department can maintain and are analyzed in Python.
 
+## Who this book is for
+
+Students taking a modern physics laboratory course will use these experiments to test models against measurements. Review graphing, basic calculus, and units before your first session. The opening guides introduce uncertainty and curve fitting.
+
 ## Start reading
 
 Read [How to Use This Manual](front-matter/01-how-to-use-this-manual.md)
@@ -30,7 +34,7 @@ Try each question before opening it. Follow the link inside to review the topic.
 
 Keep the original entry legible. Record the correction and its reason beside it so a reader can reconstruct what changed.
 
-[Review laboratory notebooks](front-matter/03-the-laboratory-notebook.md)
+[Review correcting notebook entries](front-matter/03-the-laboratory-notebook.md#quick-review-1)
 ```
 
 ```{admonition} Does averaging many readings remove a fixed zero offset?
@@ -38,7 +42,7 @@ Keep the original entry legible. Record the correction and its reason beside it 
 
 The offset affects every reading in the same direction. Averaging can reduce random scatter, but the offset remains in the mean.
 
-[Review measurement uncertainty](front-matter/04-uncertainty-and-curve-fitting.md)
+[Review systematic offsets](front-matter/04-uncertainty-and-curve-fitting.md#quick-review-2)
 ```
 
 ```{admonition} What might a curved pattern in the residuals of a straight-line fit tell you?
@@ -46,7 +50,7 @@ The offset affects every reading in the same direction. Averaging can reduce ran
 
 The pattern suggests systematic variation that the line misses. Check the model and the instrument response before interpreting the fitted slope.
 
-[Review curve fitting](front-matter/04-uncertainty-and-curve-fitting.md)
+[Review interpreting residuals](front-matter/04-uncertainty-and-curve-fitting.md#quick-review-3)
 ```
 
 ## The schedule

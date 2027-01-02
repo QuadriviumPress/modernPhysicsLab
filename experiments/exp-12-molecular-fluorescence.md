@@ -8,7 +8,7 @@ numbering:
 
 # Experiment 12 — Molecular Fluorescence, the Stokes Shift, and Franck–Condon
 
-[Pre-lab](#review-12-pre-lab) · [Procedure](#review-12-procedure) · [Analysis](#review-12-analysis) · [Post-lab questions](#review-12-post-lab)
+[Objectives](#goals-12) · [Pre-lab](#review-12-pre-lab) · [Procedure](#review-12-procedure) · [Analysis](#review-12-analysis) · [Post-lab questions](#review-12-post-lab) · [Before you move on](#check-12)
 
 ```{tip} Notebook prompt
 :class: qp-chapter
@@ -25,6 +25,7 @@ Label the blank and sample spectra with their acquisition settings. Note which s
 **Report** Short
 :::
 
+(goals-12)=
 ## Objectives
 
 By the end of this experiment you should be able to:
@@ -425,3 +426,10 @@ energy conservation and why not every absorbed photon follows this path.
   response. If these are available, fit the decay after accounting for that
   response. Together with an independently measured quantum yield, a
   single-exponential lifetime can estimate radiative and nonradiative rates.
+
+(check-12)=
+## Before you move on
+
+Note which features of the spectrum persist after the background correction.
+
+Next · [Experiment 13 — Counting Statistics, Half-Life, and Gamma Attenuation](exp-13-counting-statistics-and-half-life.md)
