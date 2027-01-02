@@ -25,6 +25,8 @@ and [Laboratory Safety](front-matter/02-laboratory-safety.md) before the
 before coming to the bench. Use your measurements for the analysis and
 post-lab questions.
 
+**Worked examples** · [Timing a round trip](experiments/exp-02-speed-of-light.md#worked-02) · [Measuring a symmetric pattern](experiments/exp-05-diffraction-and-resolution.md#worked-05) · [Comparing counting runs](experiments/exp-13-counting-statistics-and-half-life.md#worked-13)
+
 ## Quick review
 
 Try each question before opening it. Follow the link inside to review the topic.

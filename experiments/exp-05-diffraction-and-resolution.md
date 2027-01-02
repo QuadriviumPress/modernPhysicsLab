@@ -8,7 +8,7 @@ numbering:
 
 # Experiment 5 — Diffraction and the Resolution Limit
 
-[Objectives](#goals-05) · [Pre-lab](#review-05-pre-lab) · [Procedure](#review-05-procedure) · [Analysis](#review-05-analysis) · [Post-lab questions](#review-05-post-lab) · [Before you move on](#check-05)
+[Objectives](#goals-05) · [Pre-lab](#review-05-pre-lab) · [Procedure](#review-05-procedure) · [Analysis](#review-05-analysis) · [Post-lab questions](#review-05-post-lab) · [Measuring a symmetric pattern](#worked-05) · [Before you move on](#check-05)
 
 ```{tip} Notebook prompt
 :class: qp-chapter
@@ -472,6 +472,27 @@ possible structures, reflections, or alignment effects to check.
   advanced in 1818 as a *reductio ad absurdum* against Fresnel's wave theory,
   and then observed. It requires a clean beam and a good circular edge, and it
   is worth the trouble.
+
+(worked-05)=
+## Measuring a symmetric pattern
+
+**Quick reference** — For opposite fringes at positions $x_L$ and $x_R$, the half-spacing is $(x_R-x_L)/2$.
+
+```{admonition} Worked example
+**Problem** — A practice image has minima at pixels 132 and 188. What are the midpoint and half-spacing?
+
+**Strategy** — Keep the raw pixel coordinates until you have formed the sum and difference.
+
+**Solution** — The midpoint is $(132+188)/2=160$ pixels. The half-spacing is $(188-132)/2=28$ pixels.
+
+**Check** — Adding and subtracting 28 from 160 recovers both readings.
+```
+
+```{warning} Common mistake
+A pixel count is a detector distance. Apply the measured scale before reporting a length in millimeters.
+```
+
+**Explore further** — See [single-slit diffraction](https://quadriviumpress.com/modernPhysics/ch-05-diffraction-of-light/) in *Modern Physics*.
 
 (check-05)=
 ## Before you move on

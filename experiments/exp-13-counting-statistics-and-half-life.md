@@ -8,7 +8,7 @@ numbering:
 
 # Experiment 13 — Counting Statistics, Half-Life, and Gamma Attenuation
 
-[Objectives](#goals-13) · [Pre-lab](#review-13-pre-lab) · [Procedure](#review-13-procedure) · [Analysis](#review-13-analysis) · [Post-lab questions](#review-13-post-lab) · [Before you move on](#check-13)
+[Objectives](#goals-13) · [Pre-lab](#review-13-pre-lab) · [Procedure](#review-13-procedure) · [Analysis](#review-13-analysis) · [Post-lab questions](#review-13-post-lab) · [Comparing counting runs](#worked-13) · [Before you move on](#check-13)
 
 ```{tip} Notebook prompt
 :class: qp-chapter
@@ -448,6 +448,27 @@ actually setting that uncertainty, and what would and would not reduce it.
   the $662\ \text{keV}$ photopeak from the Compton continuum and edge, letting
   you verify the Compton formula from Chapter 6 with the same source. Compute
   the expected Compton edge at $478\ \text{keV}$ and look for it.
+
+(worked-13)=
+## Comparing counting runs
+
+**Quick reference** — For independent Poisson counts without background subtraction, the estimated standard deviation is $\sqrt{N}$ for a large observed count $N$.
+
+```{admonition} Worked example
+**Problem** — Two practice runs collect 400 and 1600 counts. How do their relative uncertainties compare?
+
+**Strategy** — Divide each estimated standard deviation by its count.
+
+**Solution** — The fractions are $20/400=5\%$ and $40/1600=2.5\%$.
+
+**Check** — Four times as many counts halve the relative uncertainty.
+```
+
+```{warning} Common mistake
+Absolute scatter grows with the count even as fractional scatter shrinks. Label which one you report.
+```
+
+**Explore further** — See [discrete probability distributions](https://quadriviumpress.com/beginningStatistics/ch-04-discrete-random-variables/) in *Beginning Statistics*.
 
 (check-13)=
 ## Before you move on

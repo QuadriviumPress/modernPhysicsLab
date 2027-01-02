@@ -8,7 +8,7 @@ numbering:
 
 # Experiment 2 — The Speed of Light
 
-[Objectives](#goals-02) · [Pre-lab](#review-02-pre-lab) · [Procedure](#review-02-procedure) · [Analysis](#review-02-analysis) · [Post-lab questions](#review-02-post-lab) · [Before you move on](#check-02)
+[Objectives](#goals-02) · [Pre-lab](#review-02-pre-lab) · [Procedure](#review-02-procedure) · [Analysis](#review-02-analysis) · [Post-lab questions](#review-02-post-lab) · [Timing a round trip](#worked-02) · [Before you move on](#check-02)
 
 ```{tip} Notebook prompt
 :class: qp-chapter
@@ -381,6 +381,27 @@ source you would need.
   times of Io over a year. Fitting the residual against Earth–Jupiter distance
   reproduces the 1676 measurement in an afternoon of Python and no apparatus
   at all.
+
+(worked-02)=
+## Timing a round trip
+
+**Quick reference** — For an out-and-back path to a reflector at distance $d$, the path length is $2d$.
+
+```{admonition} Worked example
+**Problem** — A simulated echo returns after 40 ns from a reflector 6.0 m away. What speed does this imply if instrumental delay is negligible?
+
+**Strategy** — Draw the outgoing and return legs before dividing distance by time.
+
+**Solution** — The path is 12 m. Dividing by $40\times10^{-9}$ s gives $3.0\times10^8$ m/s.
+
+**Check** — At this speed the outward trip takes 20 ns, half the measured interval.
+```
+
+```{warning} Common mistake
+A fixed electronics delay can bias every reading. Repeated timings alone cannot reveal it.
+```
+
+**Explore further** — See [the sampling distribution of a mean](https://quadriviumpress.com/beginningStatistics/ch-06-sampling-distributions/) in *Beginning Statistics*.
 
 (check-02)=
 ## Before you move on
