@@ -2,9 +2,8 @@
 
 Apparatus schematics and theory concept figures for each experiment are
 generated with matplotlib and written as SVG into
-[`../../images/`](../../images/). The rendered SVGs are **committed**,
-because the GitHub Pages workflow runs `myst build --html` only — there is
-no Python available at build time. These are static diagrams; unlike the
+[`../../images/`](../../images/). The rendered SVGs are **committed**
+for use by `npm run deploy`. These are static diagrams; unlike the
 textbook, the lab manual has no `{animation}` figures.
 
 Each experiment script produces **two** figures: the apparatus/bench
