@@ -1,4 +1,8 @@
 ---
+downloads:
+  - file: ../exports/exp-14-cosmic-ray-muon-telescope.pdf
+    title: Download experiment PDF
+    static: true
 title: A Cosmic-Ray Muon Telescope
 short_title: 14. Cosmic-Ray Muons
 label: exp-muon-telescope

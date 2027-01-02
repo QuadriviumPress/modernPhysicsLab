@@ -1,4 +1,8 @@
 ---
+downloads:
+  - file: ../exports/exp-12-molecular-fluorescence.pdf
+    title: Download experiment PDF
+    static: true
 title: Molecular Fluorescence, the Stokes Shift, and Franck–Condon
 short_title: 12. Molecular Fluorescence
 label: exp-fluorescence

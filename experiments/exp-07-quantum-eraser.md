@@ -1,4 +1,8 @@
 ---
+downloads:
+  - file: ../exports/exp-07-quantum-eraser.pdf
+    title: Download experiment PDF
+    static: true
 title: The Quantum Eraser and Complementarity
 short_title: 7. The Quantum Eraser
 label: exp-quantum-eraser

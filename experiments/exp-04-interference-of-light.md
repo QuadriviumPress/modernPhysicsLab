@@ -1,4 +1,8 @@
 ---
+downloads:
+  - file: ../exports/exp-04-interference-of-light.pdf
+    title: Download experiment PDF
+    static: true
 title: Interference of Light
 short_title: 4. Interference of Light
 label: exp-interference

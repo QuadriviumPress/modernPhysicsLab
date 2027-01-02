@@ -1,4 +1,8 @@
 ---
+downloads:
+  - file: ../exports/exp-13-counting-statistics-and-half-life.pdf
+    title: Download experiment PDF
+    static: true
 title: Counting Statistics, Half-Life, and Gamma Attenuation
 short_title: 13. Counting Statistics and Half-Life
 label: exp-counting-statistics

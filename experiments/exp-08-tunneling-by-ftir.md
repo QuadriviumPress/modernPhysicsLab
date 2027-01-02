@@ -1,4 +1,8 @@
 ---
+downloads:
+  - file: ../exports/exp-08-tunneling-by-ftir.pdf
+    title: Download experiment PDF
+    static: true
 title: Tunneling by Frustrated Total Internal Reflection
 short_title: 8. Tunneling by FTIR
 label: exp-ftir-tunneling

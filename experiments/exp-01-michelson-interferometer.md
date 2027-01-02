@@ -1,4 +1,8 @@
 ---
+downloads:
+  - file: ../exports/exp-01-michelson-interferometer.pdf
+    title: Download experiment PDF
+    static: true
 title: The Michelson Interferometer and the Ether Null Result
 short_title: 1. Michelson Interferometer
 label: exp-michelson

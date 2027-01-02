@@ -1,4 +1,8 @@
 ---
+downloads:
+  - file: ../exports/exp-05-diffraction-and-resolution.pdf
+    title: Download experiment PDF
+    static: true
 title: Diffraction and the Resolution Limit
 short_title: 5. Diffraction and Resolution
 label: exp-diffraction

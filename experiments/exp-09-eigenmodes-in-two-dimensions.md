@@ -1,4 +1,8 @@
 ---
+downloads:
+  - file: ../exports/exp-09-eigenmodes-in-two-dimensions.pdf
+    title: Download experiment PDF
+    static: true
 title: Eigenmodes, Degeneracy, and Nodal Patterns
 short_title: 9. Eigenmodes and Degeneracy
 label: exp-eigenmodes

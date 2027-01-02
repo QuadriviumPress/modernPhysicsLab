@@ -1,4 +1,8 @@
 ---
+downloads:
+  - file: ../exports/exp-02-speed-of-light.pdf
+    title: Download experiment PDF
+    static: true
 title: The Speed of Light
 short_title: 2. The Speed of Light
 label: exp-speed-of-light

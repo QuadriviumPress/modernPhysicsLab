@@ -1,4 +1,8 @@
 ---
+downloads:
+  - file: ../exports/exp-11-alkali-spectra-quantum-defect.pdf
+    title: Download experiment PDF
+    static: true
 title: Alkali Spectra, Screening, and the Quantum Defect
 short_title: 11. Alkali Spectra
 label: exp-quantum-defect

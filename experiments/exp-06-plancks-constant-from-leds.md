@@ -1,4 +1,8 @@
 ---
+downloads:
+  - file: ../exports/exp-06-plancks-constant-from-leds.pdf
+    title: Download experiment PDF
+    static: true
 title: Planck's Constant from Light-Emitting Diodes
 short_title: 6. Planck's Constant from LEDs
 label: exp-planck-leds

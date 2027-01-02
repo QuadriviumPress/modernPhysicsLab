@@ -1,4 +1,8 @@
 ---
+downloads:
+  - file: ../exports/exp-03-relativistic-beta-electrons.pdf
+    title: Download experiment PDF
+    static: true
 title: Relativistic Electrons from Beta Decay
 short_title: 3. Relativistic Beta Electrons
 label: exp-beta-electrons

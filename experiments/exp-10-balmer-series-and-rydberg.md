@@ -1,4 +1,8 @@
 ---
+downloads:
+  - file: ../exports/exp-10-balmer-series-and-rydberg.pdf
+    title: Download experiment PDF
+    static: true
 title: The Balmer Series and the Rydberg Constant
 short_title: 10. Balmer Series
 label: exp-balmer

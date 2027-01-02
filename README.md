@@ -68,3 +68,19 @@ pull requests (`.github/workflows/ci.yml`); pushes to `main` deploy via
 [CC-BY-NC-SA-4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/).
 Experiment content is original work, not adapted from a copyrighted source;
 see [`SOURCES.md`](SOURCES.md).
+
+## Individual experiment PDFs
+
+With the full PDF in `exports/` (from `npm run build:pdf` or the Exports
+artifact), run the following in a Python virtual environment before building
+the site.
+
+```sh
+python3 -m pip install PyMuPDF==1.26.7 PyYAML==6.0.3
+npm run build:chapters
+npm run build
+```
+
+Each experiment keeps the book's printed page numbers and includes its attribution
+page. Pages deployment runs the extraction automatically when a compatible
+book PDF is available.
